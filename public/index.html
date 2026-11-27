@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Opportunity Board</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <header class="hero">
+        <p class="eyebrow">YOUR NEXT OPPORTUNITY</p>
+        <h1>Find work that <span>moves you.</span></h1>
+        <p class="subhead">Explore internships, discover your next step, and keep the ones you love close.</p>
+      </header>
+      <section class="toolbar" aria-label="Job search">
+        <label class="search-wrap" for="search"><span aria-hidden="true">⌕</span><input id="search" placeholder="Search title, company or location" /></label>
+        <div class="toolbar-actions">
+          <button id="saved-toggle" class="btn saved-toggle" type="button" aria-expanded="false">Saved jobs <span id="saved-count" class="pill">0</span></button>
+        </div>
+      </section>
+      <section class="saved-section hidden" id="saved-section" aria-labelledby="saved-heading">
+        <div class="section-heading"><div><h2 id="saved-heading">Saved jobs</h2><p>Your shortlist, all in one place</p></div></div>
+        <ul id="saved-jobs" class="job-list"></ul>
+        <p id="empty-saved" class="empty">You haven't saved any jobs yet. Tap “Save job” to build your shortlist.</p>
+      </section>
+      <section aria-labelledby="jobs-heading">
+        <div class="section-heading"><div><h2 id="jobs-heading">Explore opportunities</h2><p>Curated roles to kick-start your career</p></div></div>
+        <ul id="jobs" class="job-list"></ul>
+        <p id="empty-jobs" class="empty hidden">No jobs match your search. Try another keyword.</p>
+      </section>
+      <footer>Made for your next chapter <span>✦</span></footer>
+    </main>
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>
