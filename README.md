@@ -2,6 +2,14 @@
 
 A small job board with made-up jobs and companies. Built with Node.js 20+ and no third-party packages.
 
+Clone the repo:
+
+git clone https://github.com/manishgowda17/job-board-starter
+
+Change Directory:
+
+cd job-board-starter
+
 ## Run it
 
 ```bash
